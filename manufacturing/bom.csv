@@ -1,0 +1,21 @@
+Line,Qty per board,Qty for 5 boards,Designators,Manufacturer,Manufacturer Part Number,Description,Check before ordering
+1,1,5,U1,Texas Instruments,TLV1704AIPWR,Quad comparator TSSOP-14,Part in original design
+2,2,10,U3 U4,Texas Instruments,TLC555CDR,CMOS timer SOIC-8,Confirm exact order code
+3,1,5,J1,Molex,2137160001,USB-C receptacle 16 pos through-hole,Part in original design
+4,1,5,R7,ALPS,RK09L1140A2U,10 kOhm linear potentiometer RK09L,Part in original design
+5,1,5,SW1,CTS,206-2ST,DIP switch 2 position SPST through-hole 2.54 mm,Digi-Key lists it (CT2062ST-ND)
+6,1,5,LDR1,JCHL or Senba,GL5528,Photoresistor 5 mm through-hole,Lead pitch 3 or 3.4 mm by maker; 3.4 mm fits best
+7,2,10,D1 D2,Kingbright,APHCM2012CGCK-F01,LED green 0805,Datasheet checked
+8,1,5,D3,ROHM,SML-D12Y8WT86,LED yellow 0603,Part in original design
+9,1,5,D4,ROHM,SML-P11VTT86R,LED red 0402,Part in original design
+10,2,10,D5 D6,Kingbright,APHCM2012SYCK-F01,LED yellow 0805,Listed at Digi-Key
+11,2,10,D7 D8,Inolux,IN-S85AT5UW,LED white 0805,Confirm maximum current (about 6 mA used)
+12,6,30,R1 R2 R3 R4 R5 R18,Yageo,RC1206FR-0710KL,Resistor 10 kOhm 1% 1206,Any 1206 1% equivalent works
+13,6,30,R6 R8 R9 R10 R16 R17,Yageo,RC1206FR-07620RL,Resistor 620 Ohm 1% 1206,Any 1206 1% equivalent works
+14,2,10,R19 R20,Yageo,RC1206FR-07330RL,Resistor 330 Ohm 1% 1206,Any 1206 1% equivalent works
+15,1,5,R14,Yageo,RC1206FR-07100KL,Resistor 100 kOhm 1% 1206,Any 1206 1% equivalent works
+16,1,5,R15,Yageo,RC1206FR-07430KL,Resistor 430 kOhm 1% 1206,Any 1206 1% equivalent works
+17,2,10,R11 R13,Yageo,RC0402FR-075K1L,Resistor 5.1 kOhm 1% 0402,Replaces discontinued MCR01MZPJ512; listed at Digi-Key
+18,1,5,C1,KEMET,C1206C105K5RACTU,Capacitor 1 uF 50 V X7R 1206,Replaces out-of-stock C3216X7R1H105K160AB; listed at Digi-Key
+19,2,10,C2 C3,KEMET,C1206C104K5RACTU,Capacitor 100 nF 50 V X7R 1206,Any 1206 X7R 50 V equivalent works
+20,1,5,U2,Vishay,VJ0603Y104KXAAC,Capacitor 100 nF X7R 0603 (designated U2),Part in original design
